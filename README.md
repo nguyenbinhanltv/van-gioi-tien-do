@@ -65,3 +65,7 @@ npm run format       # prettier
 Các lệnh dùng `--workspaces --if-present`, nên workspace chưa có script hoặc chưa tồn tại sẽ bị bỏ qua.
 
 CI: `.github/workflows/ci.yml` chạy `npm ci`, typecheck, test, build, lint trên Node 18 và 22.
+
+## Giấy phép
+
+Mã nguồn theo [giấy phép Apache 2.0](LICENSE). Mô hình, hình ảnh, âm thanh và lời văn của game không thuộc giấy phép này và được bảo lưu mọi quyền. [NOTICE](NOTICE) ghi rõ phạm vi từng phần; phần của bên thứ ba ở [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
