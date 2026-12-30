@@ -1,0 +1,19 @@
+Vạn Giới Tiên Đồ
+Copyright 2026 An Nguyen
+
+Two kinds of terms apply to this repository and to the game that is built from it.
+
+1. The source code is under the Apache License, Version 2.0. The text is in LICENSE. That is every file here, except for
+   part 2 and the work of others.
+
+2. All rights are reserved for the models, the pictures, the sounds and the texts of the game:
+   - the art in assets-src/, apps/client-cocos/assets/bundles/, apps/client-cocos/assets/resources/ and docs/, such as
+     sprites, tiles, icons, rigs and animation. Scripts in these folders are source code;
+   - the same art when the scripts of this repository make it anew;
+   - the texts for players (names, descriptions, dialogue), in packages/client-core/src/i18n/ and wherever else they stand
+     in the source code.
+   You may play the game where its owner publishes it. Without written permission you may not copy, change, publish or
+   sell these parts. Whoever uses the code puts something else in their place.
+
+Parts made by others are covered by neither and keep their own licences. THIRD_PARTY_NOTICES.md names them.
+docs/ASSET-LICENSES.md records where the art comes from.
